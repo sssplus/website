@@ -1,0 +1,66 @@
+/* ─── CSS custom properties ─────────────────────────────────── */
+:root {
+  --color-primary: #003366;
+  --color-accent:  #FF5722;
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen,
+    Ubuntu, Cantarell, 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+}
+
+/* ─── Base ──────────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #fff;
+  color: #1a1a2e;
+}
+
+img { max-width: 100%; height: auto; display: block; }
+
+/* ─── Grid background (hero) ────────────────────────────────── */
+.hero-grid-bg {
+  background-image:
+    linear-gradient(#4A90E2 1px, transparent 1px),
+    linear-gradient(90deg, #4A90E2 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* ─── Form feedback ─────────────────────────────────────────── */
+.form-notice {
+  padding: 1rem 1.25rem;
+  border-radius: .375rem;
+  margin-bottom: 1.5rem;
+  font-size: .9rem;
+}
+.form-notice--success { background: #ecfdf5; color: #065f46; border: 1px solid #6ee7b7; }
+.form-notice--error   { background: #fef2f2; color: #991b1b; border: 1px solid #fca5a5; }
+
+/* ─── Scroll-to-top button ──────────────────────────────────── */
+#scroll-top {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  z-index: 50;
+  width: 2.5rem;
+  height: 2.5rem;
+  background: var(--color-accent);
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  transition: background .2s;
+}
+#scroll-top.visible { display: flex; }
+#scroll-top:hover   { background: #e64a19; }
+
+/* ─── WP alignment helpers ──────────────────────────────────── */
+.alignleft  { float: left;  margin-right: 1.5em; }
+.alignright { float: right; margin-left: 1.5em; }
+.aligncenter { display: block; margin: 0 auto; }
